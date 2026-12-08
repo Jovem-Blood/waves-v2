@@ -11,7 +11,16 @@ allowBuilds:
   esbuild: true
 
 overrides:
-  '@discordjs/node-pre-gyp@0.4.5>tar': 7.5.22
-  '@discordjs/rest@2.6.1>undici': 6.28.0
+  '@discordjs/node-pre-gyp@0.4.5>tar': 8.0.2
+  '@mapbox/node-pre-gyp>tar': 8.0.2
+  '@discordjs/rest@2.6.1>undici': 6.29.1
   '@esbuild-kit/core-utils@3.3.2>esbuild': 0.25.12
-  'discord.js@14.26.4>undici': 6.28.0
+  'discord.js@14.26.4>undici': 6.29.1
+  'brace-expansion@1': 1.1.21
+  'brace-expansion@2': 2.1.7
+  'brace-expansion@5': 5.0.12
+  'cross-spawn@7': 7.1.1
+  'postcss-selector-parser@7': 7.1.6
+  'source-map-js@1': 1.2.2
+  'undici@7': 7.30.1
+  'ws@8': 8.23.0
