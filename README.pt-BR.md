@@ -78,7 +78,7 @@ A imagem já inclui o FFmpeg e o runtime Node.js necessário.
 
 ### Desenvolvimento local
 
-- Node.js 25.5.0 ou mais recente, conforme `.node-version` e `.mise.toml`.
+- Node.js 26.14.0 ou mais recente, conforme `.node-version` e `.mise.toml`.
 - pnpm 11.5.2, conforme declarado em `packageManager`.
 - FFmpeg disponível no `PATH` com suporte a Opus.
 - As mesmas credenciais e o mesmo acesso de rede exigidos no self-hosting.
